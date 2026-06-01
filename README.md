@@ -69,10 +69,8 @@ jupyter notebook
 * Include larger datasets
 * Create dashboard-style visual reports
 
-## Author
-
+👩‍💻 Author
 Muskan Gupta
 
----
-
-If you found this project useful, feel free to star the repository.
+Connect with Me
+LinkedIn: linkedin.com/in/muskan-gupta-551293386
